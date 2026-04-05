@@ -4,7 +4,7 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="logo">
-        <h2>ZOSIMA</h2>
+        <h2>SYNTAX</h2>
       </div>
       <ul className="nav-links">
         <li>

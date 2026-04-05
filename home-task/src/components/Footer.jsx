@@ -3,7 +3,7 @@ import React from "react";
 const Footer = () => {
   return (
     <footer>
-      <p>&copy; 2026 SP3141. Built with React & Pure CSS.</p>
+      <p>&copy; 2026 Syntax tech. Built with React & Pure CSS.</p>
       <div
         style={{
           marginTop: "1rem",
